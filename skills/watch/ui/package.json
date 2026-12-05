@@ -23,7 +23,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "dompurify": "^3.4.11",
+    "dompurify": "^3.5.0",
     "express": "^4.19.2",
     "highlight.js": "^11.11.1",
     "lucide-react": "^0.400.0",
