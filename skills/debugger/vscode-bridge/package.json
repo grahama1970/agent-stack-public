@@ -43,7 +43,7 @@
   "devDependencies": {
     "@types/node": "^22.15.0",
     "@types/vscode": "^1.90.0",
-    "@vscode/vsce": "^3.3.2",
+    "@vscode/vsce": "^4.1.1",
     "typescript": "^5.8.3"
   }
 }
